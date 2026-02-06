@@ -1,0 +1,17 @@
+﻿# Node
+**/node_modules/
+**/npm-debug.log*
+**/yarn-error.log*
+
+# Vite build output
+app/dist/
+
+# Azure Functions local settings (NE menjen fel!)
+api/local.settings.json
+
+# VS Code
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
